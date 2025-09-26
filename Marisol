@@ -1,0 +1,39 @@
+<¡DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi web en GitHup Pages</title>
+  <style>
+body {
+front-family: Arial, sans-serif;
+background: linear-gradient(120deg, #89f7fe, #66a6ff
+color: #333;
+text-align: center;
+padding: 50px;
+}
+h1 {
+   color: #222;
+   font-size: 3em;
+}
+p {
+  front-size: 1.2em;
+} 
+.card {
+ background: white;
+ padding: 20px;
+ border-radius: 12px;
+ box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+ display: inline-block;
+}
+</style>
+</head>
+<body>
+    <div class="card">
+         <p>TECNOLÓGICO DE ESTUDIOS SUPERIORES DE JILOTEPEC</p>
+         <p>🌎 ing. en Tecnologías de la Información y Comunicaciones</p>
+         <h1>🚀 Bienvenidos a mi página 🖥️</h1>
+         <p>Hecha con GitHub Pages</p>
+        <p>Marisol Vega Trejo</p>
+   /<div>
+</body>
+</html>
